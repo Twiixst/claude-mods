@@ -1,0 +1,11 @@
+# alte Fassung des Prüfers (hieß früher „antigravity“), nicht mehr im Marketplace
+plugins/antigravity/
+
+# von der Engine erzeugte Typen
+.claude-plugin/types/
+
+# Sicherungen, Logs, Abhängigkeiten
+*.bak*
+*.log
+node_modules/
+.DS_Store

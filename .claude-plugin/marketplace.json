@@ -1,0 +1,26 @@
+{
+  "name": "meine-mods",
+  "owner": {
+    "name": "Twiixst"
+  },
+  "metadata": {
+    "description": "Eigene Claude Code Mods"
+  },
+  "plugins": [
+    {
+      "name": "loeschschutz",
+      "source": "./plugins/loeschschutz",
+      "description": "Fragt nach, bevor Claude Dateien endgültig löscht."
+    },
+    {
+      "name": "verbrauch",
+      "source": "./plugins/verbrauch",
+      "description": "Leiste über der Befehlszeile: Tokens, Laufzeit und geschätzte Kosten der Hauptsitzung."
+    },
+    {
+      "name": "pruefer",
+      "source": "./plugins/pruefer",
+      "description": "Claude fragt Gemini (Antigravity CLI) und ChatGPT (Codex CLI) nach einer Zweitmeinung; Fenster mit Limits, laufenden Fragen, Verlauf und Modellwahl. Einrichten: „Richte mir den Prüfer ein.“"
+    }
+  ]
+}

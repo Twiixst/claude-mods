@@ -1,0 +1,6 @@
+{
+  "name": "verbrauch",
+  "version": "0.9.3",
+  "description": "Zeigt über der Befehlszeile, was die Hauptsitzung verbraucht: Tokens, Laufzeit und geschätzte Kosten in Euro, Nutzungslimits, Chat-Länge und Cache-Uhr – mit Komprimieren und Warm halten.",
+  "types": "./types/index.d.ts"
+}

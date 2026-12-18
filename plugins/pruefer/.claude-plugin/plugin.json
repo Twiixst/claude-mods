@@ -1,0 +1,6 @@
+{
+  "name": "pruefer",
+  "version": "2.2.0",
+  "description": "Prüfer: zeigt, wann Gemini (Antigravity CLI) und Codex (ChatGPT) für Claude arbeiten, dazu Rechenläufe – mit Limit, Tokens, Modellwahl und Verlauf",
+  "types": "./types/index.d.ts"
+}

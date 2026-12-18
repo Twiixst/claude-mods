@@ -1,0 +1,5 @@
+{
+  "name": "loeschschutz",
+  "version": "0.1.0",
+  "description": "Fragt nach, bevor Claude Dateien endgültig löscht (PowerShell, cmd und Bash), und zeigt, was betroffen wäre."
+}
